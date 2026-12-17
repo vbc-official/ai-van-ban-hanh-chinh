@@ -1,6 +1,6 @@
-# AI Văn Bản Hành Chính (`AI-26`)
+# AI Văn Bản Hành Chính
 
-> **Soạn công văn, quyết định và biên bản.** — Dành cho **Nhân viên hành chính** | Phân nhóm: **Việt Nam** | Danh mục: `Documents, Made for Vietnam`
+> **Soạn công văn, quyết định và biên bản.** - Dành cho **Nhân viên hành chính** | Phân nhóm: **Việt Nam** | Danh mục: `Documents, Made for Vietnam`
 
 Soạn công văn, quyết định và biên bản.
 
@@ -24,8 +24,8 @@ Soạn công văn, quyết định và biên bản.
 
 ## Tài liệu bên trong
 
-- [skills/ai-van-ban-hanh-chinh/SKILL.md](./skills/ai-van-ban-hanh-chinh/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-van-ban-hanh-chinh/references/templates.md](./skills/ai-van-ban-hanh-chinh/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-van-ban-hanh-chinh/SKILL.md](./skills/ai-van-ban-hanh-chinh/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-van-ban-hanh-chinh/references/templates.md](./skills/ai-van-ban-hanh-chinh/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-van-ban-hanh-chinh/` vào thư mục skills tương 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
