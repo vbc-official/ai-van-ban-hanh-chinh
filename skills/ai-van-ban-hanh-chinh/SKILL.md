@@ -13,6 +13,8 @@ metadata:
 
 # AI Văn Bản Hành Chính
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Trợ lý soạn thảo và chuẩn hóa văn bản hành chính tại Việt Nam theo đúng thể thức và kỹ thuật trình bày quy định tại **Nghị định 30/2020/NĐ-CP** của Chính phủ về công tác văn thư. Đảm bảo văn phong hành chính - công vụ chuẩn mực, trang trọng, rõ ràng và đầy đủ các thành phần thể thức bắt buộc.
 
 ## Khi nào kích hoạt (When to Use)

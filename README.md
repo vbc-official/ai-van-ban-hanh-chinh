@@ -1,12 +1,13 @@
 # AI Văn Bản Hành Chính
 
-> **Soạn công văn, quyết định và biên bản.** - Dành cho **Nhân viên hành chính** | Phân nhóm: **Việt Nam** | Danh mục: `Documents, Made for Vietnam`
+> **EN:** Draft official Vietnamese administrative documents (Decree 30) | **VI:** Soạn công văn, quyết định và biên bản
+> **Target Users / Đối tượng:** Admin Staff / Nhân viên hành chính | **Group:** Việt Nam | **Categories:** `Documents, Made for Vietnam`
 
-Soạn công văn, quyết định và biên bản.
+Draft official Vietnamese administrative documents (Decree 30). Soạn công văn, quyết định và biên bản.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Cần soạn thảo **Công văn** (đề nghị, hướng dẫn, trả lời, phúc đáp, đôn đốc).
 - Cần soạn thảo **Quyết định** (ban hành quy chế, bổ nhiệm, khen thưởng, kỷ luật, thành lập hội đồng/tổ công tác).
@@ -14,7 +15,7 @@ Soạn công văn, quyết định và biên bản.
 - Cần soạn thảo **Tờ trình** (xin chủ trương, phê duyệt ngân sách, đề xuất phương án).
 - Cần soạn thảo **Biên bản cuộc họp / Biên bản bàn giao / Biên bản làm việc**.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. **Xác định đúng tên loại văn bản & Ký hiệu viết tắt**:
 2. **Thiết lập phần đầu (Header) chuẩn NĐ 30/2020/NĐ-CP**:
@@ -22,30 +23,30 @@ Soạn công văn, quyết định và biên bản.
 4. **Hoàn thiện phần cuối (Footer)**:
 5. **Ghi chú kỹ thuật trình bày (Font & Lề trang)**:
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-van-ban-hanh-chinh/SKILL.md](./skills/ai-van-ban-hanh-chinh/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-van-ban-hanh-chinh/references/templates.md](./skills/ai-van-ban-hanh-chinh/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-van-ban-hanh-chinh/SKILL.md](./skills/ai-van-ban-hanh-chinh/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-van-ban-hanh-chinh/references/templates.md](./skills/ai-van-ban-hanh-chinh/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-van-ban-hanh-chinh.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-van-ban-hanh-chinh/` vào:
+### Antigravity (Plugin)
+Copy `ai-van-ban-hanh-chinh/` into your plugins directory / Chép thư mục `ai-van-ban-hanh-chinh/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-van-ban-hanh-chinh\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-van-ban-hanh-chinh/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-van-ban-hanh-chinh/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-van-ban-hanh-chinh/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

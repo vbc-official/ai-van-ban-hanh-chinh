@@ -1,6 +1,6 @@
 {
   "name": "ai-van-ban-hanh-chinh",
-  "displayName": "AI Văn Bản Hành Chính - Soạn công văn, quyết định và biên bản",
+  "displayName": "AI Văn Bản Hành Chính - Draft official Vietnamese administrative documents (Decree 30) | Soạn công văn, quyết định và biên bản",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-van-ban-hanh-chinh",
   "homepage": "https://github.com/vbc-official/ai-van-ban-hanh-chinh",
-  "description": "Soạn công văn, quyết định và biên bản. Dành cho Nhân viên hành chính.",
+  "description": "Draft official Vietnamese administrative documents (Decree 30). Soạn công văn, quyết định và biên bản. Target: Admin Staff / Nhân viên hành chính.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần soạn thảo Công văn (đề nghị, hướng dẫn, trả lời, phúc đáp, đôn đốc)",
