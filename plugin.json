@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-van-ban-hanh-chinh",
-  "homepage": "https://github.com/vbc-official/ai-van-ban-hanh-chinh",
+  "homepage": "https://github.com/vbc-official",
   "description": "Draft official Vietnamese administrative documents (Decree 30). Soạn công văn, quyết định và biên bản. Target: Admin Staff / Nhân viên hành chính.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

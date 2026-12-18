@@ -1,14 +1,7 @@
 ---
 name: ai-van-ban-hanh-chinh
-description: Soạn thảo công văn, quyết định, thông báo, tờ trình và biên bản cuộc họp chuẩn thể thức và kỹ thuật trình bày văn bản hành chính Việt Nam theo Nghị định 30/2020/NĐ-CP.
-metadata:
-  code: AI-26
-  title: "AI Văn Bản Hành Chính"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Nhân viên hành chính"
-  menu_categories: ["Documents", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Văn Bản Hành Chính: Soạn thảo công văn, quyết định, thông báo, tờ trình và biên bản cuộc họp chuẩn thể thức và kỹ thuật trình bày văn bản hành chính Việt Nam theo Nghị định 30/2020/NĐ-CP.
 ---
 
 # AI Văn Bản Hành Chính
