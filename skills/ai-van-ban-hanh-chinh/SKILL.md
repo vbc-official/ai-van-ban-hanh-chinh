@@ -1,16 +1,16 @@
 ---
 name: ai-van-ban-hanh-chinh
 description: >-
-  Use when applying AI Văn Bản Hành Chính: Soạn thảo công văn, quyết định, thông báo, tờ trình và biên bản cuộc họp chuẩn thể thức và kỹ thuật trình bày văn bản hành chính Việt Nam theo Nghị định 30/2020/NĐ-CP.
+  Kích hoạt khi: Soạn thảo công văn, quyết định, thông báo, tờ trình và biên bản cuộc họp chuẩn thể thức và kỹ thuật trình bày văn bản hành chính Việt Nam theo Nghị định 30/2020/NĐ-CP.
 ---
 
 # AI Văn Bản Hành Chính
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Trợ lý soạn thảo và chuẩn hóa văn bản hành chính tại Việt Nam theo đúng thể thức và kỹ thuật trình bày quy định tại **Nghị định 30/2020/NĐ-CP** của Chính phủ về công tác văn thư. Đảm bảo văn phong hành chính - công vụ chuẩn mực, trang trọng, rõ ràng và đầy đủ các thành phần thể thức bắt buộc.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Cần soạn thảo **Công văn** (đề nghị, hướng dẫn, trả lời, phúc đáp, đôn đốc).
 - Cần soạn thảo **Quyết định** (ban hành quy chế, bổ nhiệm, khen thưởng, kỷ luật, thành lập hội đồng/tổ công tác).
@@ -19,7 +19,7 @@ Trợ lý soạn thảo và chuẩn hóa văn bản hành chính tại Việt Na
 - Cần soạn thảo **Biên bản cuộc họp / Biên bản bàn giao / Biên bản làm việc**.
 - Cần rà soát, chỉnh sửa văn bản nháp cho đúng chuẩn **Nghị định 30/2020/NĐ-CP** (Quốc hiệu, Tiêu ngữ, Số/ký hiệu, Địa danh ngày tháng, Căn cứ pháp lý, Điều khoản, Nơi nhận, Chức danh ký).
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Nếu người dùng chỉ đưa yêu cầu tóm tắt, áp dụng các mặc định chuẩn Nghị định 30/2020/NĐ-CP và giữ placeholder `[...]` cho các thông tin riêng của cơ quan/doanh nghiệp:
 
@@ -48,7 +48,7 @@ Nếu người dùng chỉ đưa yêu cầu tóm tắt, áp dụng các mặc đ
   - `TM.` (Thay mặt tập thể lãnh đạo), `KT.` (Ký thay cấp trưởng), `TL.` (Thừa lệnh), `TUQ.` (Thừa ủy quyền).
   - Trong `Nơi nhận:` luôn có dòng cuối `Lưu: VT, [Ký hiệu đơn vị soạn thảo].` (ví dụ: `Lưu: VT, HCNS.`).
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 1. **Xác định đúng tên loại văn bản & Ký hiệu viết tắt**:
    - Công văn: Không ghi chữ "CÔNG VĂN" ở tiêu đề; phần Số/ký hiệu ghi `Số: .../CV-[Viết tắt cơ quan]`, bên dưới có `V/v ...` (trích yếu).
@@ -66,7 +66,7 @@ Nếu người dùng chỉ đưa yêu cầu tóm tắt, áp dụng các mặc đ
 5. **Ghi chú kỹ thuật trình bày (Font & Lề trang)**:
    - Đính kèm nhắc nhở nhanh: Font `Times New Roman`, khổ `A4`, lề trên/dưới `20-25 mm`, lề trái `30-35 mm`, lề phải `15-20 mm`, cỡ chữ nội dung `13-14 pt`.
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 ```markdown
 ### 1. Thông số thể thức (Nghị định 30/2020/NĐ-CP)
@@ -77,7 +77,7 @@ Nếu người dùng chỉ đưa yêu cầu tóm tắt, áp dụng các mặc đ
 [Trình bày bố cục 2 cột phần đầu, tiêu đề, nội dung chuẩn mực, nơi nhận và chữ ký bên dưới]
 ```
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 - [ ] Quốc hiệu, Tiêu ngữ đúng chính tả và viết hoa/viết thường chuẩn Nghị định 30/2020/NĐ-CP (`Độc lập - Tự do - Hạnh phúc` dùng gạch nối `-`, không dùng gạch chéo `/`).
 - [ ] Ký hiệu văn bản khớp đúng loại văn bản (`QĐ`, `TB`, `TTr`, `BB`, `CV` hoặc ký hiệu riêng của công văn).
